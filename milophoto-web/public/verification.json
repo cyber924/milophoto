@@ -1,0 +1,30 @@
+{
+  "engine": "PhotoCraft CLI 0.25.0",
+  "sample": "synthetic 3-layer product PSD",
+  "layerRoundtrip": [
+    [
+      "Product - original protected",
+      1.0,
+      true,
+      true
+    ],
+    [
+      "Contact shadow",
+      0.45098039507865906,
+      false,
+      true
+    ],
+    [
+      "Warm studio background",
+      1.0,
+      false,
+      true
+    ]
+  ],
+  "compositeMeanAbsolutePixelError": 1.736111111111111e-05,
+  "hiddenChangedPixels": 40711,
+  "restoredChangedPixels": 17112,
+  "dropShadowChangedPixels": 13042,
+  "productOpaquePixelsUnchanged": true,
+  "browserEditorTest": "Blocked: testing browser has neither working WebGPU nor WebGL2."
+}
