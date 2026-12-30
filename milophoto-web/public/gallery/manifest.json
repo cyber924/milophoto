@@ -1,0 +1,256 @@
+{
+  "results": [
+    {
+      "id": "fashion-studio",
+      "title": "베이지 컬렉션 · 자연광 스튜디오",
+      "description": "동일 인물과 의상, 좌측 창가의 자연광·바닥 그림자 조합",
+      "category": "fashion",
+      "image": "/gallery/fashion-studio.webp",
+      "sources": [
+        {
+          "label": "원본 모델 (보기용)",
+          "src": "/gallery/fashion-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "공간 배경 (보기용)",
+          "src": "/gallery/studio-source.webp"
+        }
+      ],
+      "layerCount": 5,
+      "layers": [
+        "Protected original / fashion",
+        "Shoe contact right",
+        "Shoe contact left",
+        "Soft ground shadow",
+        "Studio / Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/fashion-studio.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 5,
+        "마스크": "적용 · 복원",
+        "PSD 저장·재열기": "통과",
+        "원본 SHA-256": "바이트 동일",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "fashion-street",
+      "title": "베이지 컬렉션 · 유럽 거리",
+      "description": "같은 모델 원본을 거리 배경의 원근과 발 위치에 맞춰 배치",
+      "category": "fashion",
+      "image": "/gallery/fashion-street.webp",
+      "sources": [
+        {
+          "label": "원본 모델 (보기용)",
+          "src": "/gallery/fashion-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "공간 배경 (보기용)",
+          "src": "/gallery/outdoor-source.webp"
+        }
+      ],
+      "layerCount": 5,
+      "layers": [
+        "Protected original / fashion",
+        "Shoe contact right",
+        "Shoe contact left",
+        "Soft ground shadow",
+        "Outdoor / Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/fashion-street.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 5,
+        "마스크": "적용 · 복원",
+        "PSD 저장·재열기": "통과",
+        "원본 SHA-256": "바이트 동일",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "product-travertine",
+      "title": "앰버 세럼 · 트라버틴 촬영",
+      "description": "원본 라벨과 유리 질감을 유지하고 접지 그림자만 추가",
+      "category": "product",
+      "image": "/gallery/product-travertine.webp",
+      "sources": [
+        {
+          "label": "원본 상품 (보기용)",
+          "src": "/gallery/product-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "공간 배경 (보기용)",
+          "src": "/gallery/pedestal-source.webp"
+        }
+      ],
+      "layerCount": 4,
+      "layers": [
+        "Protected original / product",
+        "Product contact shadow",
+        "Soft cast shadow",
+        "Pedestal / Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/product-travertine.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 4,
+        "마스크": "적용 · 복원",
+        "PSD 저장·재열기": "통과",
+        "원본 SHA-256": "바이트 동일",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "product-closeup",
+      "title": "앰버 세럼 · 프리미엄 클로즈업",
+      "description": "동일 상품 스마트 오브젝트를 확대하고 배경 색감만 조정",
+      "category": "product",
+      "image": "/gallery/product-closeup.webp",
+      "sources": [
+        {
+          "label": "원본 상품 (보기용)",
+          "src": "/gallery/product-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "공간 배경 (보기용)",
+          "src": "/gallery/pedestal-source.webp"
+        }
+      ],
+      "layerCount": 5,
+      "layers": [
+        "Protected original / product",
+        "Product contact shadow",
+        "Soft cast shadow",
+        "Background light adjustment",
+        "Pedestal / Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/product-closeup.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 5,
+        "마스크": "적용 · 복원",
+        "PSD 저장·재열기": "통과",
+        "원본 SHA-256": "바이트 동일",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "technical-original",
+      "title": "상품 모형 · 3개 레이어 기본 합성",
+      "description": "상품·배경·그림자의 기본 구조를 확인하는 실습 PSD",
+      "category": "technical",
+      "image": "/verification/composite.png",
+      "sources": [
+        {
+          "label": "상품 원본",
+          "src": "/samples/product.png",
+          "transparent": true
+        },
+        {
+          "label": "스튜디오 배경",
+          "src": "/samples/background.png"
+        }
+      ],
+      "layerCount": 3,
+      "layers": [
+        "Product - original protected",
+        "Contact shadow",
+        "Warm studio background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "psd": "/samples/milo-product.psd",
+      "recipe": "/verification.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 3,
+        "PSD 저장·재열기": "통과",
+        "기능 검증": "합성 및 복원",
+        "원본 유지": "불투명 픽셀 확인"
+      }
+    },
+    {
+      "id": "technical-hidden",
+      "title": "상품 모형 · 피사체 레이어만 숨김",
+      "description": "배경과 그림자는 그대로 두고 상품 레이어 표시만 끈 결과",
+      "category": "technical",
+      "image": "/gallery/technical-hidden.webp",
+      "sources": [
+        {
+          "label": "상품 원본",
+          "src": "/samples/product.png",
+          "transparent": true
+        },
+        {
+          "label": "스튜디오 배경",
+          "src": "/samples/background.png"
+        }
+      ],
+      "layerCount": 3,
+      "layers": [
+        "Product - original protected (숨김)",
+        "Contact shadow",
+        "Warm studio background"
+      ],
+      "restored": true,
+      "originalPreserved": false,
+      "psd": null,
+      "recipe": "/verification.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 3,
+        "PSD 저장·재열기": "통과",
+        "기능 검증": "레이어 숨김",
+        "원본 유지": "숨김 상태 확인"
+      }
+    },
+    {
+      "id": "technical-shadow",
+      "title": "상품 모형 · 그림자 및 마스크 보정",
+      "description": "그림자를 45%로 줄이고 마스크를 적용한 PSD 복원 결과",
+      "category": "technical",
+      "image": "/verification/restored.png",
+      "sources": [
+        {
+          "label": "상품 원본",
+          "src": "/samples/product.png",
+          "transparent": true
+        },
+        {
+          "label": "스튜디오 배경",
+          "src": "/samples/background.png"
+        }
+      ],
+      "layerCount": 3,
+      "layers": [
+        "Product - original protected",
+        "Contact shadow",
+        "Warm studio background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "psd": null,
+      "recipe": "/verification.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 3,
+        "PSD 저장·재열기": "통과",
+        "기능 검증": "합성 및 복원",
+        "원본 유지": "불투명 픽셀 확인"
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": "fashion-street",
+  "engineVersion": "PhotoCraft CLI 0.25.0",
+  "verifiedAt": "2026-12-30",
+  "dimensions": [
+    600,
+    800
+  ],
+  "originalAssetSHA256": "2e5bc92d6133b3585486e72a3d7f3692f7d698d7a3d769f3aae7bdac91ddfb1e",
+  "extractedSourceSHA256": "2e5bc92d6133b3585486e72a3d7f3692f7d698d7a3d769f3aae7bdac91ddfb1e",
+  "sourceBytesIdentical": true,
+  "layerCount": 5,
+  "layers": [
+    {
+      "blend": "Normal",
+      "bounds": [
+        150,
+        180,
+        370,
+        545
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 7,
+      "kind": "Smart Object",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Protected original / fashion",
+      "opacity": 1.0,
+      "selected": true,
+      "smartContents": {
+        "id": 6,
+        "instances": 1
+      },
+      "smartFilters": [],
+      "smartFiltersEnabled": true,
+      "smartSource": {
+        "fileName": "exec-82233736-9fca-4d95-939a-33d4c56bed25.png",
+        "kind": "embedded",
+        "uuid": "75aacc03-2cd2-ad7e-078f-3dbc3b6c33c9"
+      },
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        326,
+        707,
+        56,
+        25
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 5,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Shoe contact right",
+      "opacity": 0.4588235318660736,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        266,
+        707,
+        52,
+        24
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 4,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Shoe contact left",
+      "opacity": 0.501960813999176,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        245,
+        694,
+        163,
+        53
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 3,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Soft ground shadow",
+      "opacity": 0.18039216101169586,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 2,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Outdoor / Background",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    }
+  ],
+  "projectFileSHA256": "8e623942be44539ec5895d7524592a7b2428e0bc51d840e52ccf2e60cd1367e1",
+  "publishedImageSHA256": "4b22e6d594b5313105c65b529ea1a1efbab8ccb97fec12c1d4a36649dbad49a9",
+  "commands": [
+    {
+      "command": "image.imageSize",
+      "params": {
+        "width": 600,
+        "height": 800
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Outdoor / Background"
+      }
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 1.6
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          260,
+          711,
+          133,
+          19
+        ],
+        "fill": "#3c352d",
+        "name": "Soft ground shadow"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 7
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.18,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          272,
+          714,
+          40,
+          10
+        ],
+        "fill": "#3c352d",
+        "name": "Shoe contact left"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 2.6
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.5,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          333,
+          714,
+          42,
+          11
+        ],
+        "fill": "#3c352d",
+        "name": "Shoe contact right"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 2.6
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.46,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "exec-82233736-9fca-4d95-939a-33d4c56bed25.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 37.64045,
+        "center": [
+          328.9157303370786,
+          453.0
+        ]
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Protected original / fashion"
+      }
+    },
+    {
+      "command": "select.loadSelection",
+      "params": {
+        "channel": "transparency"
+      }
+    },
+    {
+      "command": "select.modify.contract",
+      "params": {
+        "radius": 1
+      }
+    },
+    {
+      "command": "select.modify.feather",
+      "params": {
+        "radius": 0.7
+      }
+    },
+    {
+      "command": "layer.layerMask.revealSelection",
+      "params": {}
+    },
+    {
+      "command": "select.deselect",
+      "params": {}
+    }
+  ],
+  "reopenedPSD": true,
+  "note": "Source assets generated for independent test. Final composite and PSD are rendered by the official PhotoCraft engine. Downloadable image is a WebP export after reopening PSD."
+}

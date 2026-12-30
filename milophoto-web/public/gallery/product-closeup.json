@@ -1,0 +1,282 @@
+{
+  "id": "product-closeup",
+  "engineVersion": "PhotoCraft CLI 0.25.0",
+  "verifiedAt": "2026-12-30",
+  "dimensions": [
+    600,
+    800
+  ],
+  "originalAssetSHA256": "9358b595771584664706775a44cfde76381b696d1b5457f6b8ec1a6a4b906a9b",
+  "extractedSourceSHA256": "9358b595771584664706775a44cfde76381b696d1b5457f6b8ec1a6a4b906a9b",
+  "sourceBytesIdentical": true,
+  "layerCount": 5,
+  "layers": [
+    {
+      "blend": "Normal",
+      "bounds": [
+        219,
+        147,
+        217,
+        521
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 7,
+      "kind": "Smart Object",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Protected original / product",
+      "opacity": 1.0,
+      "selected": true,
+      "smartContents": {
+        "id": 6,
+        "instances": 1
+      },
+      "smartFilters": [],
+      "smartFiltersEnabled": true,
+      "smartSource": {
+        "fileName": "exec-da77bea2-c239-423c-9802-f77951ae4fed.png",
+        "kind": "embedded",
+        "uuid": "d6a565b9-ab75-e596-2da7-7d308a627283"
+      },
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        218,
+        651,
+        178,
+        26
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 5,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Product contact shadow",
+      "opacity": 0.5411764979362488,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        195,
+        637,
+        257,
+        58
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 4,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Soft cast shadow",
+      "opacity": 0.23137255012989044,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "adjustment": {
+        "kind": "brightnessContrast",
+        "params": {
+          "brightness": -11.0,
+          "contrast": 11.0,
+          "legacy": false
+        }
+      },
+      "blend": "Normal",
+      "bounds": null,
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 3,
+      "kind": "Adjustment",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Background light adjustment",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 2,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Pedestal / Background",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    }
+  ],
+  "projectFileSHA256": "53d9dfbbca526c2266d8e3e63dc35275ea111749982a75b258f196e1e31ba6fd",
+  "publishedImageSHA256": "df38e816986fff86ea5c422db1ee87459876fdeae78c263e72fd24223766d499",
+  "commands": [
+    {
+      "command": "image.crop",
+      "params": {
+        "x": 92,
+        "y": 130,
+        "width": 900,
+        "height": 1200,
+        "targetWidth": 600,
+        "targetHeight": 800
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Pedestal / Background"
+      }
+    },
+    {
+      "command": "layer.newAdjustmentLayer.brightnessContrast",
+      "params": {
+        "brightness": -11,
+        "contrast": 11,
+        "name": "Background light adjustment"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          210.5,
+          654,
+          226,
+          24
+        ],
+        "fill": "#543d2b",
+        "name": "Soft cast shadow"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 7
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.23,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          224.5,
+          658,
+          165,
+          12
+        ],
+        "fill": "#543d2b",
+        "name": "Product contact shadow"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 2.6
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.54,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "exec-da77bea2-c239-423c-9802-f77951ae4fed.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 36.83084,
+        "center": [
+          306.18415417558884,
+          407.65738758029977
+        ]
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Protected original / product"
+      }
+    },
+    {
+      "command": "select.loadSelection",
+      "params": {
+        "channel": "transparency"
+      }
+    },
+    {
+      "command": "select.modify.contract",
+      "params": {
+        "radius": 1
+      }
+    },
+    {
+      "command": "select.modify.feather",
+      "params": {
+        "radius": 0.7
+      }
+    },
+    {
+      "command": "layer.layerMask.revealSelection",
+      "params": {}
+    },
+    {
+      "command": "select.deselect",
+      "params": {}
+    }
+  ],
+  "reopenedPSD": true,
+  "note": "Source assets generated for independent test. Final composite and PSD are rendered by the official PhotoCraft engine. Downloadable image is a WebP export after reopening PSD."
+}

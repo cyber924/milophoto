@@ -1,0 +1,244 @@
+{
+  "id": "product-travertine",
+  "engineVersion": "PhotoCraft CLI 0.25.0",
+  "verifiedAt": "2026-12-30",
+  "dimensions": [
+    600,
+    800
+  ],
+  "originalAssetSHA256": "9358b595771584664706775a44cfde76381b696d1b5457f6b8ec1a6a4b906a9b",
+  "extractedSourceSHA256": "9358b595771584664706775a44cfde76381b696d1b5457f6b8ec1a6a4b906a9b",
+  "sourceBytesIdentical": true,
+  "layerCount": 4,
+  "layers": [
+    {
+      "blend": "Normal",
+      "bounds": [
+        229,
+        189,
+        184,
+        444
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 6,
+      "kind": "Smart Object",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Protected original / product",
+      "opacity": 1.0,
+      "selected": true,
+      "smartContents": {
+        "id": 5,
+        "instances": 1
+      },
+      "smartFilters": [],
+      "smartFiltersEnabled": true,
+      "smartSource": {
+        "fileName": "exec-da77bea2-c239-423c-9802-f77951ae4fed.png",
+        "kind": "embedded",
+        "uuid": "1833f4c6-cc0e-8a8e-167c-5b8cee127aab"
+      },
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        227,
+        617,
+        152,
+        26
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 4,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Product contact shadow",
+      "opacity": 0.5411764979362488,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        204,
+        603,
+        231,
+        58
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 3,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Soft cast shadow",
+      "opacity": 0.23137255012989044,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 2,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Pedestal / Background",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    }
+  ],
+  "projectFileSHA256": "800e23addff255eb7873758f9442561908cda038904a8d382d3814c8bfd7b340",
+  "publishedImageSHA256": "8f746dd831c4b33016aee8177ed70c744788c9a92f90c40901ba28fe18b45dcc",
+  "commands": [
+    {
+      "command": "image.imageSize",
+      "params": {
+        "width": 600,
+        "height": 800
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Pedestal / Background"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          219.0,
+          620,
+          201,
+          24
+        ],
+        "fill": "#51402b",
+        "name": "Soft cast shadow"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 7
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.23,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          233.0,
+          624,
+          140,
+          12
+        ],
+        "fill": "#51402b",
+        "name": "Product contact shadow"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 2.6
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.54,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "exec-da77bea2-c239-423c-9802-f77951ae4fed.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 31.40614,
+        "center": [
+          302.1570306923626,
+          411.41327623126335
+        ]
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Protected original / product"
+      }
+    },
+    {
+      "command": "select.loadSelection",
+      "params": {
+        "channel": "transparency"
+      }
+    },
+    {
+      "command": "select.modify.contract",
+      "params": {
+        "radius": 1
+      }
+    },
+    {
+      "command": "select.modify.feather",
+      "params": {
+        "radius": 0.7
+      }
+    },
+    {
+      "command": "layer.layerMask.revealSelection",
+      "params": {}
+    },
+    {
+      "command": "select.deselect",
+      "params": {}
+    }
+  ],
+  "reopenedPSD": true,
+  "note": "Source assets generated for independent test. Final composite and PSD are rendered by the official PhotoCraft engine. Downloadable image is a WebP export after reopening PSD."
+}
