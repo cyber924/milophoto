@@ -132,9 +132,9 @@
   "sourceBytesIdentical": true,
   "castShadowVisibleChangedPixels": 8438,
   "depthVisibleChangedPixels": 100214,
-  "publishedImageSHA256": "9930b557416286fe9193e69b47ef832a4c1017df5ab7a5561932268880cba2c5",
-  "beforeSHA256": "e22f71bbd40169e94368ffeee7160232f05a11034c60a2de29584e7c6db15560",
-  "projectFileSHA256": "be012f973b6c0801488e73e8d4f311c77b285e40a030c073feb3790c0f1600d6",
+  "publishedImageSHA256": "e21623189d33111470b05a1fe9cacf3b51ec10bcf454cc1726c701b6b25bd207",
+  "beforeSHA256": "d1ad0054db61764b8f59216424e26e1df25f1a9ee4ca152afbace40257a75b51",
+  "projectFileSHA256": "6eb1e4192d09fdb131e5d144fd50bf57421e51c90d20820fbbcf7acf0a949c33",
   "layerCount": 11,
   "layers": [
     {
@@ -445,7 +445,7 @@
       "smartFilters": [],
       "smartFiltersEnabled": true,
       "smartSource": {
-        "fileName": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "fileName": "v2-walk-background.png",
         "kind": "embedded",
         "uuid": "3b55093b-400a-9e3a-e659-dd6c609dc0c6"
       },
@@ -480,7 +480,7 @@
     {
       "command": "file.placeEmbedded",
       "params": {
-        "path": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "path": "v2-walk-background.png",
         "smartObject": true,
         "fit": false,
         "scale": 55.24861878453039,

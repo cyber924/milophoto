@@ -3,22 +3,22 @@
   "panels": [
     {
       "id": "v2-walk",
-      "sha256": "9930b557416286fe9193e69b47ef832a4c1017df5ab7a5561932268880cba2c5"
+      "sha256": "e21623189d33111470b05a1fe9cacf3b51ec10bcf454cc1726c701b6b25bd207"
     },
     {
       "id": "v2-turn",
-      "sha256": "b169fa01e054bfac620fdaa183deb83c0e5c085b68bd878b03d35ffe8fb6f131"
+      "sha256": "6c0ff5c9d45f07f8a2dc340e7e70e4afe27d5227915dfcfb588b53cff65a3fad"
     },
     {
       "id": "v2-seat",
-      "sha256": "50b197c7c3ecbd02a3708eec45b853c8e9ef491560ef38763500fc8751d8246b"
+      "sha256": "d0b0b4064db13c1b01846229319061a2add3bbe3dceb2a8c7b5ff5ab9b8633a7"
     },
     {
       "id": "v2-lookback",
-      "sha256": "92c331bfdfa60e6495b86625103c9707ad9b1c4fb9bd8b261d26fec7d20400ed"
+      "sha256": "3d33d8e4135b56a33a21b947ec6d2b866070f2e053b2493fc08a75b2b5fab827"
     }
   ],
-  "imageSHA256": "d053f285ce476e553e5e0be3554cc9822587087a83237eb357ead5b15cc2c592",
+  "imageSHA256": "37784a4579e98a0681dac91f0e0940377bddb7cc5a84e266a5a32abf48871029",
   "sourceSpriteSHA256": "06eebe2106f50c0281fc48ddbbb91e6cd2442014b18e772989881795546c82ac",
   "note": "Four independent original pose crops created and rendered by PhotoCraft. Pose references generated for the test; identical identity and garment are visually targeted, not mathematically verified across pose source assets. No new generation of final composite. The seating source includes the chair."
 }

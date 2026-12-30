@@ -159,9 +159,9 @@
   "sourceBytesIdentical": true,
   "castShadowVisibleChangedPixels": 7567,
   "depthVisibleChangedPixels": 104597,
-  "publishedImageSHA256": "50b197c7c3ecbd02a3708eec45b853c8e9ef491560ef38763500fc8751d8246b",
-  "beforeSHA256": "60ea12ceb1d7ecff738df3d3a2c165f412b86d68b123b77d9edd6fcb5b5dbcb8",
-  "projectFileSHA256": "acfdf834058d7869f105e1d9f64b91cc6a04e6bd22af6bd61af9888dd513947e",
+  "publishedImageSHA256": "d0b0b4064db13c1b01846229319061a2add3bbe3dceb2a8c7b5ff5ab9b8633a7",
+  "beforeSHA256": "728d233d4dfa962d281c28806a524f484d2ab1b7aab18879694e1152f9b6b7c4",
+  "projectFileSHA256": "97b7851ee14c38d0b052ee4f494433402c9fec60754800120b2867ae0dcbc3cb",
   "layerCount": 13,
   "layers": [
     {
@@ -518,7 +518,7 @@
       "smartFilters": [],
       "smartFiltersEnabled": true,
       "smartSource": {
-        "fileName": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "fileName": "v2-seat-background.png",
         "kind": "embedded",
         "uuid": "3b55093b-400a-9e3a-e659-dd6c609dc0c6"
       },
@@ -553,7 +553,7 @@
     {
       "command": "file.placeEmbedded",
       "params": {
-        "path": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "path": "v2-seat-background.png",
         "smartObject": true,
         "fit": false,
         "scale": 55.24861878453039,

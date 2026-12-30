@@ -22,6 +22,7 @@ try {
   rmSync('dist', {recursive:true,force:true}); mkdirSync('dist', {recursive:true});
   cpSync('public','dist',{recursive:true});
   cpSync(release,'dist/editor',{recursive:true});
+  const editorEntry='dist/editor/index.html';writeFileSync(editorEntry,readFileSync(editorEntry,'utf8').replace('</body>','<script type="module" src="/editor-transfer.js"></script></body>'));
   mkdirSync('dist/samples',{recursive:true});
   makeDemo('dist/samples');
   const parts=readFileSync(join(release,'app','parts.txt'),'utf8');
