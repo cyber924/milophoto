@@ -1,0 +1,10 @@
+import {readFileSync,statSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const manifest=JSON.parse(readFileSync('dist/engine.json','utf8'));
+assert.equal(manifest.version,'0.25.0');assert.equal(manifest.auth,false);assert.equal(manifest.cloudStorage,false);
+const parts=readFileSync('dist/editor/app/parts.txt','utf8').trim().split(/\s+/).filter(x=>x.includes('.part-'));
+for(const part of parts)assert.ok(statSync('dist/editor/app/'+part).size>0,'missing WASM part');
+const psd=readFileSync('dist/samples/milo-product.psd');assert.equal(psd.subarray(0,4).toString(),'8BPS');assert.equal(psd.readUInt32BE(14),640);assert.equal(psd.readUInt32BE(18),480);assert.equal(psd.readInt16BE(42),3);
+for(const file of ['product','shadow','background','preview'])assert.ok(readFileSync(`dist/samples/${file}.png`).subarray(1,4).equals(Buffer.from('PNG')));
+console.log('PASS: official WASM manifest and all parts, 3-layer PSD fixture, 4 PNG files, no auth/cloud storage.');
