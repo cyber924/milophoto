@@ -1,6 +1,288 @@
 {
   "results": [
     {
+      "id": "v2-walk",
+      "title": "01 · 걸어오는 순간",
+      "description": "정면 워킹 · 한쪽 발이 바닥에 닿는 순간",
+      "category": "fashion",
+      "version": 2,
+      "series": "호텔 로비 4컷",
+      "image": "/gallery/v2-walk.webp",
+      "sources": [
+        {
+          "label": "V1 동일 구도 보정 전",
+          "src": "/gallery/v2-walk-before.webp"
+        },
+        {
+          "label": "원본 피사체 (보기용)",
+          "src": "/gallery/v2-walk-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "원본 공간 (보기용)",
+          "src": "/gallery/v2-hotel-source.webp"
+        }
+      ],
+      "layerCount": 11,
+      "layers": [
+        "Unified photographic grain",
+        "Directional light / clipped bounce",
+        "Color / clipped scene balance",
+        "Illumination / clipped tone curve",
+        "Subject / protected original",
+        "Contact / support 1",
+        "Floor / subtle optical reflection",
+        "Cast shadow / projected actual silhouette",
+        "Depth / calibrated Field Blur",
+        "Background / protected source",
+        "Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/v2-walk.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 11,
+        "조명": "Curves · Color Balance · 반사광",
+        "경계": "Refine Edge · 레이어 마스크",
+        "심도": "독립 Field Blur · 다중 초점 핀",
+        "심도 차이 픽셀": 100214,
+        "그림자": "실루엣 투영 · 개별 접지",
+        "그림자 차이 픽셀": 8438,
+        "PSD 저장·재열기": "통과",
+        "피사체 원본 SHA-256": "바이트 동일",
+        "배경 원본 SHA-256": "바이트 동일",
+        "원근": "수동 보정 소실점 · 카메라 높이 기반",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "v2-turn",
+      "title": "02 · 옆으로 돌아서기",
+      "description": "측면 포즈 · 같은 호텔, 위치와 시선 변화",
+      "category": "fashion",
+      "version": 2,
+      "series": "호텔 로비 4컷",
+      "image": "/gallery/v2-turn.webp",
+      "sources": [
+        {
+          "label": "V1 동일 구도 보정 전",
+          "src": "/gallery/v2-turn-before.webp"
+        },
+        {
+          "label": "원본 피사체 (보기용)",
+          "src": "/gallery/v2-turn-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "원본 공간 (보기용)",
+          "src": "/gallery/v2-hotel-source.webp"
+        }
+      ],
+      "layerCount": 12,
+      "layers": [
+        "Unified photographic grain",
+        "Directional light / clipped bounce",
+        "Color / clipped scene balance",
+        "Illumination / clipped tone curve",
+        "Subject / protected original",
+        "Contact / support 2",
+        "Contact / support 1",
+        "Floor / subtle optical reflection",
+        "Cast shadow / projected actual silhouette",
+        "Depth / calibrated Field Blur",
+        "Background / protected source",
+        "Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/v2-turn.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 12,
+        "조명": "Curves · Color Balance · 반사광",
+        "경계": "Refine Edge · 레이어 마스크",
+        "심도": "독립 Field Blur · 다중 초점 핀",
+        "심도 차이 픽셀": 100855,
+        "그림자": "실루엣 투영 · 개별 접지",
+        "그림자 차이 픽셀": 6564,
+        "PSD 저장·재열기": "통과",
+        "피사체 원본 SHA-256": "바이트 동일",
+        "배경 원본 SHA-256": "바이트 동일",
+        "원근": "수동 보정 소실점 · 카메라 높이 기반",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "v2-seat",
+      "title": "03 · 잠시 앉아서",
+      "description": "착석 포즈 · 의자와 모델은 동일 자세 원본 에셋으로 보호",
+      "category": "fashion",
+      "version": 2,
+      "series": "호텔 로비 4컷",
+      "image": "/gallery/v2-seat.webp",
+      "sources": [
+        {
+          "label": "V1 동일 구도 보정 전",
+          "src": "/gallery/v2-seat-before.webp"
+        },
+        {
+          "label": "원본 피사체 (보기용)",
+          "src": "/gallery/v2-seat-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "원본 공간 (보기용)",
+          "src": "/gallery/v2-hotel-source.webp"
+        }
+      ],
+      "layerCount": 13,
+      "layers": [
+        "Unified photographic grain",
+        "Directional light / clipped bounce",
+        "Color / clipped scene balance",
+        "Illumination / clipped tone curve",
+        "Subject / protected original",
+        "Contact / support 3",
+        "Contact / support 2",
+        "Contact / support 1",
+        "Floor / subtle optical reflection",
+        "Cast shadow / projected actual silhouette",
+        "Depth / calibrated Field Blur",
+        "Background / protected source",
+        "Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/v2-seat.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 13,
+        "조명": "Curves · Color Balance · 반사광",
+        "경계": "Refine Edge · 레이어 마스크",
+        "심도": "독립 Field Blur · 다중 초점 핀",
+        "심도 차이 픽셀": 104597,
+        "그림자": "실루엣 투영 · 개별 접지",
+        "그림자 차이 픽셀": 7567,
+        "PSD 저장·재열기": "통과",
+        "피사체 원본 SHA-256": "바이트 동일",
+        "배경 원본 SHA-256": "바이트 동일",
+        "원근": "수동 보정 소실점 · 카메라 높이 기반",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "v2-lookback",
+      "title": "04 · 돌아보며 걷기",
+      "description": "뒤돌아보는 워킹 · 한쪽 발로 체중을 지탱",
+      "category": "fashion",
+      "version": 2,
+      "series": "호텔 로비 4컷",
+      "image": "/gallery/v2-lookback.webp",
+      "sources": [
+        {
+          "label": "V1 동일 구도 보정 전",
+          "src": "/gallery/v2-lookback-before.webp"
+        },
+        {
+          "label": "원본 피사체 (보기용)",
+          "src": "/gallery/v2-lookback-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "원본 공간 (보기용)",
+          "src": "/gallery/v2-hotel-source.webp"
+        }
+      ],
+      "layerCount": 11,
+      "layers": [
+        "Unified photographic grain",
+        "Directional light / clipped bounce",
+        "Color / clipped scene balance",
+        "Illumination / clipped tone curve",
+        "Subject / protected original",
+        "Contact / support 1",
+        "Floor / subtle optical reflection",
+        "Cast shadow / projected actual silhouette",
+        "Depth / calibrated Field Blur",
+        "Background / protected source",
+        "Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/v2-lookback.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 11,
+        "조명": "Curves · Color Balance · 반사광",
+        "경계": "Refine Edge · 레이어 마스크",
+        "심도": "독립 Field Blur · 다중 초점 핀",
+        "심도 차이 픽셀": 102363,
+        "그림자": "실루엣 투영 · 개별 접지",
+        "그림자 차이 픽셀": 6129,
+        "PSD 저장·재열기": "통과",
+        "피사체 원본 SHA-256": "바이트 동일",
+        "배경 원본 SHA-256": "바이트 동일",
+        "원근": "수동 보정 소실점 · 카메라 높이 기반",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
+      "id": "v2-product",
+      "title": "앰버 세럼 · 정밀 상품 합성",
+      "description": "동일 제품 원본 · 트라버틴 위 접지·광원·카메라 심도 보정",
+      "category": "product",
+      "version": 2,
+      "series": "상품 검증",
+      "image": "/gallery/v2-product.webp",
+      "sources": [
+        {
+          "label": "V1 동일 구도 보정 전",
+          "src": "/gallery/v2-product-before.webp"
+        },
+        {
+          "label": "원본 피사체 (보기용)",
+          "src": "/gallery/product-source.webp",
+          "transparent": true
+        },
+        {
+          "label": "원본 공간 (보기용)",
+          "src": "/gallery/pedestal-source.webp"
+        }
+      ],
+      "layerCount": 10,
+      "layers": [
+        "Unified photographic grain",
+        "Directional light / clipped bounce",
+        "Color / clipped scene balance",
+        "Illumination / clipped tone curve",
+        "Subject / protected original",
+        "Contact / support 1",
+        "Cast shadow / projected actual silhouette",
+        "Depth / calibrated Field Blur",
+        "Background / protected source",
+        "Background"
+      ],
+      "restored": true,
+      "originalPreserved": true,
+      "recipe": "/gallery/v2-product.json",
+      "checks": {
+        "실제 엔진": "PhotoCraft CLI 0.25.0",
+        "레이어 수": 10,
+        "조명": "Curves · Color Balance · 반사광",
+        "경계": "Refine Edge · 레이어 마스크",
+        "심도": "독립 Field Blur · 다중 초점 핀",
+        "심도 차이 픽셀": 44476,
+        "그림자": "실루엣 투영 · 개별 접지",
+        "그림자 차이 픽셀": 3578,
+        "PSD 저장·재열기": "통과",
+        "피사체 원본 SHA-256": "바이트 동일",
+        "배경 원본 SHA-256": "바이트 동일",
+        "원근": "상품 높이 수동 보정",
+        "이미지 크기": "600 × 800"
+      }
+    },
+    {
       "id": "fashion-studio",
       "title": "베이지 컬렉션 · 자연광 스튜디오",
       "description": "동일 인물과 의상, 좌측 창가의 자연광·바닥 그림자 조합",
@@ -252,5 +534,17 @@
         "원본 유지": "불투명 픽셀 확인"
       }
     }
-  ]
+  ],
+  "series": {
+    "title": "호텔 로비 · 4컷 실사 화보",
+    "description": "같은 모델·의상을 기준으로 제작한 4개 자세의 독립 원본으로 합성. 말풍선 없이 정면 워킹, 측면, 착석, 뒤돌아보기.",
+    "image": "/gallery/v2-four-cut.webp",
+    "ids": [
+      "v2-walk",
+      "v2-turn",
+      "v2-seat",
+      "v2-lookback"
+    ],
+    "proof": "/gallery/v2-series.json"
+  }
 }

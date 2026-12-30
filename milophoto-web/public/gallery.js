@@ -12,7 +12,7 @@ else {
  function detail(item){
   document.querySelector('#detail-title').textContent=item.title;
   document.querySelector('#detail-description').textContent=item.description;
-  const visuals=document.querySelector('#detail-visuals');visuals.replaceChildren();
+  const visuals=document.querySelector('#detail-visuals');visuals.replaceChildren();visuals.classList.remove('series-full');visuals.classList.toggle('v2-compare',item.version===2);
   for(const view of [{label:'실제 합성 결과',src:item.image},...(item.sources||[])]){
    const fig=el('figure');fig.append(picture(view.src,view.label,view.transparent?'transparent':''),el('figcaption',view.label));visuals.append(fig);
   }
@@ -21,12 +21,21 @@ else {
   const links=document.querySelector('#detail-links');links.replaceChildren(link('합성 결과 다운로드',item.image,true));if(item.recipe)links.append(link('실제 검증 기록',item.recipe));if(item.psd)links.append(link('PSD 다운로드',item.psd,true));
   dialog.showModal();
  }
- function render(){grid.replaceChildren();const visible=results.filter(x=>current==='all'||x.category===current);count.textContent='검색 '+visible.length+'장 / 전체 '+results.length+'장';
-  for(const item of visible){const card=el('article',null,'result-card'),button=el('button',null,'result-image');button.type='button';button.setAttribute('aria-label',item.title+' 확대 및 비교');button.append(picture(item.image,item.title),el('span',item.category==='fashion'?'패션 화보':item.category==='product'?'제품 광고':'기능 검증','result-tag'));button.onclick=()=>detail(item);
+ function render(){grid.replaceChildren();const visible=results.filter(x=>current==='all'||(current==='v2'?x.version===2:x.category===current));count.textContent='검색 '+visible.length+'장 / 전체 '+results.length+'장';
+  for(const item of visible){const card=el('article',null,'result-card'),button=el('button',null,'result-image');button.type='button';button.setAttribute('aria-label',item.title+' 확대 및 비교');button.append(picture(item.image,item.title),el('span',item.version===2?'정밀 합성 V2':item.category==='fashion'?'패션 화보':item.category==='product'?'제품 광고':'기능 검증','result-tag'));button.onclick=()=>detail(item);
    const body=el('div',null,'result-content');body.append(el('h2',item.title),el('p',item.description));const meta=el('div',null,'result-meta');meta.append(el('span',item.layerCount+'개 레이어'));if(item.restored)meta.append(el('span','PSD 복원 확인'));if(item.originalPreserved===true)meta.append(el('span','원본 보존 확인'));body.append(meta);const actions=el('div',null,'result-actions');const inspect=el('button','레이어 비교','btn');inspect.type='button';inspect.onclick=()=>detail(item);actions.append(inspect,link('이미지 저장',item.image,true));body.append(actions);card.append(button,body);grid.append(card);}
   if(!visible.length)grid.append(el('p','해당 테스트 결과가 없습니다.','loading'));
  }
  filters.forEach(b=>b.addEventListener('click',()=>{current=b.dataset.filter;filters.forEach(f=>{f.classList.toggle('selected',f===b);f.setAttribute('aria-pressed',String(f===b));});render();}));
+ if(data.series){
+    const feature=document.querySelector('#series-feature');feature.hidden=false;
+    const preview=el('button',null,'series-image');preview.type='button';preview.setAttribute('aria-label','호텔 로비 4컷 확대');preview.append(picture(data.series.image,data.series.title));
+    const copy=el('div',null,'series-copy');copy.append(el('span','정밀 합성 V2','series-kicker'),el('h2',data.series.title),el('p',data.series.description));
+    const buttons=el('div',null,'series-buttons');for(const id of data.series.ids){const item=results.find(x=>x.id===id);if(!item)continue;const b=el('button',item.title,'btn secondary');b.type='button';b.onclick=()=>detail(item);buttons.append(b);} copy.append(buttons);
+    const actions=el('div',null,'actions');actions.append(link('4컷 전체 이미지 저장',data.series.image,true),link('시리즈 검증 기록',data.series.proof));copy.append(actions);
+    preview.onclick=()=>{const seriesItem={title:data.series.title,description:data.series.description,image:data.series.image,sources:[],layers:data.series.ids.map(id=>results.find(x=>x.id===id).title),checks:{'제작 방식':'PhotoCraft 실제 엔진 합성','원본 보존':'각 컷 스마트 오브젝트 SHA 일치','컷 구성':'4개 원본 자세·말풍선 없음'},recipe:data.series.proof};detail(seriesItem);document.querySelector('#detail-visuals').classList.add('series-full');};
+    feature.append(preview,copy);
+ }
  document.querySelector('#close-dialog').onclick=()=>dialog.close();
  dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
  render();

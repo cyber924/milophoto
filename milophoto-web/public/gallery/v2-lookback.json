@@ -1,0 +1,924 @@
+{
+  "id": "v2-lookback",
+  "engineVersion": "PhotoCraft CLI 0.25.0",
+  "reopenedPSD": true,
+  "dimensions": [
+    600,
+    800
+  ],
+  "calibration": {
+    "id": "v2-lookback",
+    "horizonY": 341,
+    "groundY": 653,
+    "centerX": 341,
+    "subjectHeightM": 1.66,
+    "cameraHeightM": 1.2,
+    "shadowColor": "#64513d",
+    "shadowDxRatio": 0.3968,
+    "shadowDyRatio": -0.12,
+    "shadowOpacity": 0.4,
+    "shadowBlur": 4.5,
+    "floorReflection": true,
+    "farBlur": 3.5,
+    "middleBlur": 1.9,
+    "curve": [
+      [
+        0,
+        0
+      ],
+      [
+        55,
+        50
+      ],
+      [
+        128,
+        121
+      ],
+      [
+        210,
+        215
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "midtones": [
+      2,
+      0,
+      -3
+    ],
+    "highlights": [
+      1,
+      0,
+      -3
+    ],
+    "bounceColor": "#bbad98",
+    "contactPoints": [
+      [
+        294,
+        348,
+        592
+      ]
+    ],
+    "derivedHeightPx": 431.59999999999997,
+    "subjectBounds": [
+      274.9905882352941,
+      221.40000000000003,
+      407.0094117647059,
+      653
+    ],
+    "contactSpans": [
+      [
+        249,
+        285
+      ],
+      [
+        294,
+        348
+      ]
+    ],
+    "supportAnchors": [
+      [
+        294,
+        348,
+        592
+      ]
+    ],
+    "focusPins": [
+      {
+        "x": 0.18,
+        "y": 0.08,
+        "blur": 3.5
+      },
+      {
+        "x": 0.82,
+        "y": 0.13,
+        "blur": 3.5
+      },
+      {
+        "x": 0.5,
+        "y": 0.42625,
+        "blur": 1.9
+      },
+      {
+        "x": 0.5683333333333334,
+        "y": 0.81625,
+        "blur": 0.22
+      },
+      {
+        "x": 0.15,
+        "y": 0.9,
+        "blur": 0.45
+      },
+      {
+        "x": 0.85,
+        "y": 0.95,
+        "blur": 0.65
+      }
+    ],
+    "shadowQuad": [
+      [
+        446.2494682352941,
+        601.208
+      ],
+      [
+        578.2682917647059,
+        601.208
+      ],
+      [
+        407.0094117647059,
+        653
+      ],
+      [
+        274.9905882352941,
+        653
+      ]
+    ]
+  },
+  "originalAssetSHA256": "5808df3bf01fe82c91d95113296a7be483215c0d7627e7519caeb2b6fd4b4e95",
+  "extractedSourceSHA256": "5808df3bf01fe82c91d95113296a7be483215c0d7627e7519caeb2b6fd4b4e95",
+  "backgroundOriginalSHA256": "ad1be234d35c02ad3169e884cbd9cbfde344d485c9ff45fccf92a57ca869d631",
+  "backgroundExtractedSHA256": "ad1be234d35c02ad3169e884cbd9cbfde344d485c9ff45fccf92a57ca869d631",
+  "sourceBytesIdentical": true,
+  "castShadowVisibleChangedPixels": 6129,
+  "depthVisibleChangedPixels": 102363,
+  "publishedImageSHA256": "92c331bfdfa60e6495b86625103c9707ad9b1c4fb9bd8b261d26fec7d20400ed",
+  "beforeSHA256": "3cb4378506ccb87311f2b534862bb429c1d61a2f561460a42fe738b9153b7a7a",
+  "projectFileSHA256": "f484a66e071471cf5c116bdc783ab4da6b0c5704f95613242a4d9a9dcd139f93",
+  "layerCount": 11,
+  "layers": [
+    {
+      "blend": "Normal",
+      "bounds": null,
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 14,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Unified photographic grain",
+      "opacity": 0.3490196168422699,
+      "selected": true,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": true,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 13,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Directional light / clipped bounce",
+      "opacity": 0.10196078568696976,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "adjustment": {
+        "kind": "colorBalance",
+        "params": {
+          "highlights": [
+            1.0,
+            0.0,
+            -3.0
+          ],
+          "midtones": [
+            2.0,
+            0.0,
+            -3.0
+          ],
+          "preserveLuminosity": true,
+          "shadows": [
+            2.0,
+            0.0,
+            -3.0
+          ]
+        }
+      },
+      "blend": "Normal",
+      "bounds": null,
+      "clipped": true,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 12,
+      "kind": "Adjustment",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Color / clipped scene balance",
+      "opacity": 0.6509804129600525,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "adjustment": {
+        "kind": "curves",
+        "params": {
+          "blue": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              255.0,
+              255.0
+            ]
+          ],
+          "green": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              255.0,
+              255.0
+            ]
+          ],
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              55.0,
+              50.0
+            ],
+            [
+              128.0,
+              121.0
+            ],
+            [
+              210.0,
+              215.0
+            ],
+            [
+              255.0,
+              255.0
+            ]
+          ],
+          "red": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              255.0,
+              255.0
+            ]
+          ]
+        }
+      },
+      "blend": "Normal",
+      "bounds": null,
+      "clipped": true,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 11,
+      "kind": "Adjustment",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Illumination / clipped tone curve",
+      "opacity": 0.7019608020782471,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        103,
+        212,
+        434,
+        454
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 10,
+      "kind": "Smart Object",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Subject / protected original",
+      "opacity": 1.0,
+      "selected": false,
+      "smartContents": {
+        "id": 9,
+        "instances": 1
+      },
+      "smartFilters": [],
+      "smartFiltersEnabled": true,
+      "smartSource": {
+        "fileName": "v2-lookback-source.png",
+        "kind": "embedded",
+        "uuid": "70339eeb-8746-90ab-1f66-283724297d3d"
+      },
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        306,
+        631,
+        56,
+        20
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 8,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Contact / support 1",
+      "opacity": 0.5686274766921997,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        263,
+        638,
+        156,
+        107
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 7,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Floor / subtle optical reflection",
+      "opacity": 0.12941177189350128,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Multiply",
+      "bounds": [
+        278,
+        590,
+        249,
+        74
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": true,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 6,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Cast shadow / projected actual silhouette",
+      "opacity": 0.4000000059604645,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 5,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Depth / calibrated Field Blur",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 4,
+      "kind": "Smart Object",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Background / protected source",
+      "opacity": 1.0,
+      "selected": false,
+      "smartContents": {
+        "id": 3,
+        "instances": 1
+      },
+      "smartFilters": [],
+      "smartFiltersEnabled": true,
+      "smartSource": {
+        "fileName": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "kind": "embedded",
+        "uuid": "3b55093b-400a-9e3a-e659-dd6c609dc0c6"
+      },
+      "vectorMaskEnabled": null,
+      "visible": true
+    },
+    {
+      "blend": "Normal",
+      "bounds": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "clipped": false,
+      "fill": 1.0,
+      "hasMask": false,
+      "hasVectorMask": false,
+      "hasXmp": false,
+      "id": 2,
+      "kind": "Pixel",
+      "labelColor": "none",
+      "linkGroup": null,
+      "name": "Background",
+      "opacity": 1.0,
+      "selected": false,
+      "vectorMaskEnabled": null,
+      "visible": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "exec-c34e795e-00f0-407b-9b58-cbe7908818ae.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 55.24861878453039,
+        "center": [
+          300.0,
+          400.0
+        ]
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Background / protected source"
+      }
+    },
+    {
+      "command": "layer.duplicate",
+      "params": {
+        "name": "Depth / calibrated Field Blur"
+      }
+    },
+    {
+      "command": "layer.rasterize.smartObject",
+      "params": {}
+    },
+    {
+      "command": "filter.blurGallery.fieldBlur",
+      "params": {
+        "pinSpace": "canvas",
+        "pins": [
+          {
+            "x": 0.18,
+            "y": 0.08,
+            "blur": 3.5
+          },
+          {
+            "x": 0.82,
+            "y": 0.13,
+            "blur": 3.5
+          },
+          {
+            "x": 0.5,
+            "y": 0.42625,
+            "blur": 1.9
+          },
+          {
+            "x": 0.5683333333333334,
+            "y": 0.81625,
+            "blur": 0.22
+          },
+          {
+            "x": 0.15,
+            "y": 0.9,
+            "blur": 0.45
+          },
+          {
+            "x": 0.85,
+            "y": 0.95,
+            "blur": 0.65
+          }
+        ]
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "v2-lookback-source.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 72.5378151,
+        "center": [
+          329.03126050420167,
+          437.92537815126053
+        ]
+      }
+    },
+    {
+      "command": "layer.rasterize.smartObject",
+      "params": {}
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Cast shadow / projected actual silhouette"
+      }
+    },
+    {
+      "command": "edit.fill",
+      "params": {
+        "contents": "color",
+        "color": "#64513d",
+        "preserveTransparency": true
+      }
+    },
+    {
+      "command": "edit.transform",
+      "params": {
+        "rect": [
+          274.9905882352941,
+          221.40000000000003,
+          407.0094117647059,
+          653
+        ],
+        "quad": [
+          [
+            446.2494682352941,
+            601.208
+          ],
+          [
+            578.2682917647059,
+            601.208
+          ],
+          [
+            407.0094117647059,
+            653
+          ],
+          [
+            274.9905882352941,
+            653
+          ]
+        ],
+        "interpolation": "bicubic"
+      }
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 4.5
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "blend": "Multiply",
+        "opacity": 0.4
+      }
+    },
+    {
+      "command": "layer.layerMask.revealAll",
+      "params": {}
+    },
+    {
+      "command": "paint.gradient",
+      "params": {
+        "from": [
+          341,
+          653
+        ],
+        "to": [
+          512.25888,
+          601.208
+        ],
+        "colors": [
+          "#ffffff",
+          "#d8d8d8",
+          "#777777"
+        ],
+        "target": "mask"
+      }
+    },
+    {
+      "command": "channel.target",
+      "params": {
+        "channel": "composite"
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "v2-lookback-source.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 72.5378151,
+        "center": [
+          329.03126050420167,
+          437.92537815126053
+        ]
+      }
+    },
+    {
+      "command": "layer.rasterize.smartObject",
+      "params": {}
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Floor / subtle optical reflection"
+      }
+    },
+    {
+      "command": "edit.transform",
+      "params": {
+        "rect": [
+          274.9905882352941,
+          221.40000000000003,
+          407.0094117647059,
+          653
+        ],
+        "quad": [
+          [
+            274.9905882352941,
+            730.688
+          ],
+          [
+            407.0094117647059,
+            730.688
+          ],
+          [
+            407.0094117647059,
+            653
+          ],
+          [
+            274.9905882352941,
+            653
+          ]
+        ],
+        "interpolation": "bicubic"
+      }
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 6.0
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.13
+      }
+    },
+    {
+      "command": "layer.layerMask.revealAll",
+      "params": {}
+    },
+    {
+      "command": "paint.gradient",
+      "params": {
+        "from": [
+          341,
+          653
+        ],
+        "to": [
+          341,
+          730.688
+        ],
+        "colors": [
+          "#ffffff",
+          "#555555",
+          "#000000"
+        ],
+        "target": "mask"
+      }
+    },
+    {
+      "command": "channel.target",
+      "params": {
+        "channel": "composite"
+      }
+    },
+    {
+      "command": "shape.create",
+      "params": {
+        "kind": "ellipse",
+        "rect": [
+          311.8863865546218,
+          636.9431932773109,
+          45.17042016806727,
+          8
+        ],
+        "fill": "#64513d",
+        "name": "Contact / support 1"
+      }
+    },
+    {
+      "command": "shape.rasterize",
+      "params": {}
+    },
+    {
+      "command": "filter.blur.gaussianBlur",
+      "params": {
+        "radius": 2.2
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "opacity": 0.57,
+        "blend": "Multiply"
+      }
+    },
+    {
+      "command": "file.placeEmbedded",
+      "params": {
+        "path": "v2-lookback-source.png",
+        "smartObject": true,
+        "fit": false,
+        "scale": 72.5378151,
+        "center": [
+          329.03126050420167,
+          437.92537815126053
+        ]
+      }
+    },
+    {
+      "command": "layer.setProps",
+      "params": {
+        "name": "Subject / protected original"
+      }
+    },
+    {
+      "command": "select.loadSelection",
+      "params": {
+        "channel": "transparency"
+      }
+    },
+    {
+      "command": "select.refineEdge",
+      "params": {
+        "radius": 0,
+        "smartRadius": false,
+        "smooth": 0,
+        "feather": 0.4,
+        "contrast": 0,
+        "shiftEdge": -3,
+        "output": "selection"
+      }
+    },
+    {
+      "command": "layer.layerMask.revealSelection",
+      "params": {}
+    },
+    {
+      "command": "select.deselect",
+      "params": {}
+    },
+    {
+      "command": "layer.newAdjustmentLayer.curves",
+      "params": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            55,
+            50
+          ],
+          [
+            128,
+            121
+          ],
+          [
+            210,
+            215
+          ],
+          [
+            255,
+            255
+          ]
+        ],
+        "clipToPrevious": true,
+        "name": "Illumination / clipped tone curve",
+        "opacity": 0.7
+      }
+    },
+    {
+      "command": "layer.newAdjustmentLayer.colorBalance",
+      "params": {
+        "shadows": [
+          2,
+          0,
+          -3
+        ],
+        "midtones": [
+          2,
+          0,
+          -3
+        ],
+        "highlights": [
+          1,
+          0,
+          -3
+        ],
+        "preserveLuminosity": true,
+        "clipToPrevious": true,
+        "name": "Color / clipped scene balance",
+        "opacity": 0.65
+      }
+    },
+    {
+      "command": "layer.new.layer",
+      "params": {
+        "name": "Directional light / clipped bounce",
+        "clipToPrevious": true,
+        "mode": "Multiply",
+        "opacity": 0.1
+      }
+    },
+    {
+      "command": "paint.gradient",
+      "params": {
+        "from": [
+          274.9905882352941,
+          221.40000000000003
+        ],
+        "to": [
+          407.0094117647059,
+          221.40000000000003
+        ],
+        "colors": [
+          "#ffffff",
+          "#bbad98"
+        ]
+      }
+    },
+    {
+      "command": "layer.newAdjustmentLayer.grain",
+      "params": {
+        "amount": 8,
+        "size": 8,
+        "roughness": 55,
+        "seed": 67,
+        "name": "Unified photographic grain",
+        "opacity": 0.35
+      }
+    }
+  ],
+  "note": "All composites are native PhotoCraft CPU exports from the reopened PSD; camera calibration is manually set for sample assets. Embedded source bytes verified for both subject and background. V1 preview uses same sources and placement, with only generic shadow and mask."
+}
